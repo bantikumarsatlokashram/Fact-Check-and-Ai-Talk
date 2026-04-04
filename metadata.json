@@ -1,0 +1,5 @@
+{
+  "name": "Search Feature Toggle",
+  "description": "A modern, glassmorphism UI component for toggling Google Search integration with simulated async operations and error handling.",
+  "requestFramePermissions": []
+}
